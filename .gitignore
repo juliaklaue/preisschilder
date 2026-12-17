@@ -1,0 +1,9 @@
+input/
+ausgabe/
+downloadseite/
+__pycache__/
+uv/
+windows/
+.venv/
+*.pdf
+.DS_Store
