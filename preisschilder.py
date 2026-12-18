@@ -474,12 +474,17 @@ def main(argv=None) -> int:
         zeichne_schilder(alle, ziel, args.spalten, args.reihen, args.klemmrand, metas)
     except OSError:
         # Neben der Rechnung darf nicht geschrieben werden (z. B. Mail-Anhang direkt aus Apple Mail
-        # gezogen) -> stattdessen in den Ordner Downloads
+        # gezogen) -> auf den Schreibtisch, notfalls nach Downloads oder in den Benutzerordner
         if args.ausgabe:
             raise
-        ordner = Path.home() / "Downloads"
-        ziel = (ordner if ordner.is_dir() else Path.home()) / ziel.name
-        zeichne_schilder(alle, ziel, args.spalten, args.reihen, args.klemmrand, metas)
+        for ordner in (Path.home() / "Desktop", Path.home() / "Downloads", Path.home()):
+            ziel = ordner / ziel.name
+            try:
+                zeichne_schilder(alle, ziel, args.spalten, args.reihen, args.klemmrand, metas)
+                break
+            except OSError:
+                if ordner == Path.home():
+                    raise
     print(f"\n{len(alle)} Preisschilder -> {ziel}")
     if hinweise:
         print(f"⚠️  {hinweise} Artikel mit Hinweisen – bitte oben prüfen.")

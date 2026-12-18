@@ -26,7 +26,7 @@ neue Version gibt (Datei `VERSION`), und installiert sie dann selbst. Ohne Inter
 vorhandene Version. Mit der Umgebungsvariable `PREISSCHILDER_KEIN_UPDATE=1` lässt sich das abschalten.
 Beim allerersten Start wird einmalig ca. 50 MB geladen (uv, Python, Bibliotheken), danach geht es offline.
 
-Erzeugt `Preisschilder_RG26-155156.pdf` neben der Rechnung (geht das nicht, z. B. bei einem Anhang direkt aus Apple Mail: im Ordner Downloads) (A4, 3×7 Schilder, Schnittlinien gestrichelt)
+Erzeugt `Preisschilder_RG26-155156.pdf` neben der Rechnung (geht das nicht, z. B. bei einem Anhang direkt aus Apple Mail: auf dem Schreibtisch) (A4, 3×7 Schilder, Schnittlinien gestrichelt)
 öffnet es gleich und listet im Terminal alle Artikel mit berechnetem Preis sowie alles Übersprungene auf.
 Am Ende des PDFs steht eine **Preisübersicht** (alle Artikel alphabetisch mit Art.-Nr., Gebinde, EK netto,
 MwSt, Pfand und Verkaufspreis) zum Abheften, falls ein Schild verloren geht. Am besten einseitig drucken,

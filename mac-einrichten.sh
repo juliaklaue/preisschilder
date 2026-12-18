@@ -58,7 +58,7 @@ main() {
   [ -n "$STILL" ] && return 0
   echo
   echo "Fertig! Das Programm liegt hier: $ZIEL"
-  echo "Rechnungs-PDF einfach auf Preisschilder.app ziehen. Updates kommen künftig automatisch."
+  echo "Rechnungs-PDF einfach auf Preisschilder.app ziehen."
   open -R "$ZIEL"
 }
 
